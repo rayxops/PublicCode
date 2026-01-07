@@ -1,0 +1,22 @@
+# CI/CD with GitHub Actions
+
+This project demonstrates how to set up a basic CI/CD pipeline using GitHub Actions for a Node.js application.
+
+## Features
+
+- Automatically runs tests on every push and pull request to the `main` branch
+- Uses GitHub-hosted runners (Ubuntu)
+- Easily extendable to include build, lint, and deployment steps
+
+## Project Structure
+
+- `src/`: Application source code
+- `tests/`: Unit tests
+- `.github/workflows/`: CI/CD pipeline configuration
+
+## Getting Started
+
+Install dependencies:
+
+```bash
+npm install
