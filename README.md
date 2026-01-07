@@ -1,6 +1,7 @@
 # Projet GitHub portfolio 
 
-## CoolScript sont des script powershell de gestion et administration
+## CoolScript
+script powershell de gestion et administration
 
 ## Snake-Game  
 un petit jeux coder en JS avec des test unitaire. Le but est de lui mettre un pipeline Github action prochainement
